@@ -1,0 +1,228 @@
+.nombre{
+    color: yellow;
+}
+
+
+
+.ver{
+    display: flex;
+    align-items: end;
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+    transform: 0.5s;
+}
+
+.ver:hover{
+    transform: 0.5s;
+    color:#3b5998;
+}
+
+#info{
+    color: rgb(255, 166, 0);
+}
+
+#info:hover{
+    color:white;
+    font-size: 17px;
+}
+
+#repuestos{
+    color: rgb(255, 166, 0);
+}
+
+#repuestos:hover{
+    background-color: rgba(255, 255, 255, 0.781);
+    color: rgb(44, 44, 105);
+    font-size: 18px;
+}
+
+#contacto{
+    color: rgb(255, 166, 0);
+    font-size: 18px;
+}
+#contacto:hover{
+    background-color: rgba(255, 255, 255, 0.781);
+    color: rgb(44, 44, 105);
+}
+
+#contenido{
+    color: rgb(255, 166, 0);
+}
+
+#contenido:hover{
+    color:white;
+    font-size: 17px;
+}
+.redes ul{
+    background-color: rgb(44, 44, 105);
+    border-top: solid rgba(0, 0, 0, 0.644) 5px;
+}
+
+
+/* Control de imagen */
+.drop-area{
+    border: 5px dashed #ddd;
+    height: 500px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.drop-area.active{
+    background-color: #6969695e;
+    color: black;
+    border: 2px dashed #3b3b3b;
+}
+
+.drop-area h2{
+    font-size: 30px;
+    color: black;
+    font-weight:700;
+}
+
+.drop-area span{
+    font-size: 80px;
+    color: black;
+}
+
+.drop-area label{
+    padding: 10px 25px;
+    font-size: 20px;
+    border: none;
+    outline:none;
+    background-color: #5256ad;
+    color: white;
+    border-radius: 5px;
+    cursor:pointer;
+    margin: 20px;
+}
+input[type="file"]{
+    display: none;
+}
+
+/*Capa que se crea de forma denamica para cuando se suba un nuevo archivo */
+.file-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border: solid 1px #ddd;
+}
+#imgpreview{
+    object-fit: cover;
+    object-fit: contain;
+    content: none;
+}
+#preview{
+    margin-top: 10px;
+}
+
+.status-text{
+    padding: 0 10px;
+}
+
+.success{
+    color: #52ad5a;
+}
+
+.failure{
+    color: #ff0000;
+}
+
+#editar{
+    cursor: pointer;
+    font-size: 40px;
+    background-color: #ddd;
+    border-radius: 3px;
+}
+
+#descripcion{
+    margin-top: 10px;
+    width: 100%;
+    display: block;
+    font-size: 20px;
+    border: none;
+}
+
+#descripcion::placeholder{
+    font-size: 20px;
+}
+
+#descripcion:focus{
+    outline: none;
+
+}
+
+
+#icon{
+    font-size: 35px;
+}
+
+#clave{
+    font-size: 30px;
+    width:100%;
+    border: none;
+    font-weight:bold;
+}
+
+.input_icon{
+    position: relative;
+}
+.input_icon #editar{
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+}
+
+#titulo, #clave:focus{
+    outline: none;
+    border: transparent;
+}
+
+#publicar_repuesto{
+    background-color: rgba(38, 38, 150, 0.74);
+    padding: 10px;
+    margin: 20px 0;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    width: 100px;
+    float: right;
+}
+
+#publicar_repuesto:hover{
+    background-color: rgba(24, 24, 170, 0.74);
+}
+
+#publicar_repuesto:active{
+    border: solid 3px rgb(255, 166, 0);
+}
+#icon_user{
+    font-size: 40px;
+}
+
+/* Media Queries*/
+
+/*pantallas pequeñas*/
+@media (max-width: 1000px){
+
+    #publicar_repuesto{
+        width: 30%;
+        float: left;
+    }
+    
+}
+@media (max-width: 800px){
+    #clave{
+        font-size: 1.5rem;
+    }
+    #publicar_repuesto{
+        width: 50%;
+        float: left;
+    }
+    
+}

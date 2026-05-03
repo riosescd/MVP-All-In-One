@@ -1,0 +1,157 @@
+body{
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+
+.container{
+  background-color: gainsboro;
+  border-radius: 10px;
+}
+
+.container-banner{
+  position: relative;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+
+}
+
+.banner{
+  border-radius: 10px;
+  position:absolute;
+  width: 100%;
+  height: 400px;
+  background-color: gray;
+}
+
+.banner #camera-banner{
+  font-size: 34px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+ .banner #foto-banner{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+
+}
+
+.img-avatar{
+  width: 200px;
+  position: relative;
+  border-radius: 10px;
+  text-align: center;
+  padding: 40px;
+
+}
+.avatar {
+  background-color: rgb(180, 180, 180);
+  cursor: pointer;
+  width: 100%;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-fit: cover;
+}
+
+#foto, #imagen-banner{
+  display: none;
+}
+
+  #camera{
+  position: relative;
+  font-size: 24px;
+  cursor: pointer;
+  left: 100px;
+  bottom: 20px;
+
+}
+
+
+.user-name {
+  width: 500px;
+  position: relative;
+  padding: 5px;
+  text-align: center;
+  font-size: 30px;
+  right: 150px;
+  border: none;
+  background:none;
+  color: rgb(255, 196, 0);
+  font-weight: 800;
+  outline: none;
+}
+
+
+.socials {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  margin-top: 2rem;
+}
+.socials li {
+  font-size: 25px;
+  display: inline-block;
+  margin: 5px;
+}
+
+.socials i{
+  font-size: 50px;
+  vertical-align: middle;
+
+}
+.socials a{
+  text-decoration: none;
+  vertical-align: middle;
+  color: black;
+
+}
+
+.icon {
+  width:16px;
+  height: 16px;
+  display: inline-block;
+  background-size: cover;
+}
+
+.about {
+  margin-top: auto;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.about h3 {
+  font-size: 30px;
+  text-align: center;
+}
+
+#descripcion{
+  padding: 20px;
+  width: auto;
+  height: auto;
+  font-size: 20px;
+  resize: none;
+  outline: none;
+  background-color: rgba(128, 128, 128, 0.397);
+}
+
+
+@media (max-width:900px){
+  .about{
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .about h3{
+    text-align: start;
+  }
+
+}
